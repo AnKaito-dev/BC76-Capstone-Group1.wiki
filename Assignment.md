@@ -1,3 +1,7 @@
 ### Page assignment
-AN: Home & Contact
-SANG: About & Services
+
+***
+
+`AN` : Home & Contact
+
+`SANG` : About & Services
